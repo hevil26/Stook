@@ -1,0 +1,15 @@
+name: Suggest an idea
+description: Something you would like Stook to do.
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Your idea"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "What would it help you do?"
+    validations:
+      required: false

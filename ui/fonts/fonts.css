@@ -1,0 +1,15 @@
+/* Fonts packed with Stook. Each one is free under the SIL Open Font License; see licences. */
+@font-face{font-family:'Anton';src:url('anton-latin-400.woff2') format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Titan One';src:url('titan-one-latin-400.woff2') format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Bowlby One';src:url('bowlby-one-latin-400.woff2') format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Gloock';src:url('gloock-latin-400.woff2') format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Silkscreen';src:url('silkscreen-latin-400.woff2') format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Silkscreen';src:url('silkscreen-latin-700.woff2') format('woff2');font-weight:700;font-display:block}
+@font-face{font-family:'Alfa Slab One';src:url('alfa-slab-one-latin-400.woff2') format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'UnifrakturCook';src:url('unifrakturcook-latin-700.woff2') format('woff2');font-weight:700;font-display:block}
+@font-face{font-family:'Archivo Black';src:url('archivo-black-latin-400.woff2') format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Schibsted Grotesk';src:url('schibsted-grotesk-latin-wght.woff2') format('woff2');font-weight:400 900;font-display:block}
+@font-face{font-family:'Overpass';src:url('overpass-latin-wght.woff2') format('woff2');font-weight:100 900;font-display:block}
+@font-face{font-family:'Hanken Grotesk';src:url('hanken-grotesk-latin-wght.woff2') format('woff2');font-weight:100 900;font-display:block}
+@font-face{font-family:'Bricolage Grotesque';src:url('bricolage-grotesque-latin-wght.woff2') format('woff2');font-weight:200 800;font-display:block}
+@font-face{font-family:'Playfair Display';src:url('playfair-display-latin-wght.woff2') format('woff2');font-weight:400 900;font-display:block}

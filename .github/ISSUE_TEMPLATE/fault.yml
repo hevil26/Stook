@@ -1,0 +1,84 @@
+name: Report a fault
+description: Something in Stook does not work as it should.
+body:
+  - type: markdown
+    attributes:
+      value: "Do not attach private PDFs. For a security fault, use the Security tab, not this form."
+  - type: textarea
+    id: did
+    attributes:
+      label: "What you did"
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: "What happened"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What should have happened"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Stook version"
+      description: "Right-click Stook.exe, choose Properties, then Details."
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: "Windows version"
+      description: "Press Windows and R, type winver and press Enter."
+    validations:
+      required: true
+  - type: dropdown
+    id: tool
+    attributes:
+      label: "Which tool"
+      description: "Leave empty if it is not about one tool."
+      options:
+        - "Merge PDFs"
+        - "Split a PDF"
+        - "Remove pages"
+        - "Extract pages"
+        - "Reorder pages"
+        - "Rotate pages"
+        - "Compress"
+        - "Repair"
+        - "Flatten"
+        - "Word, Excel, PowerPoint"
+        - "Images to PDF"
+        - "Saved web page"
+        - "PDF to Word"
+        - "PDF to Excel"
+        - "PDF to PowerPoint"
+        - "PDF to images"
+        - "PDF to plain text"
+        - "Read and select text"
+        - "Read a scanned PDF"
+        - "Add text or images"
+        - "Page numbers"
+        - "Watermark"
+        - "Crop pages"
+        - "Fill in a form"
+        - "Title and author"
+        - "Lock with a password"
+        - "Unlock"
+        - "Black out information"
+        - "Sign"
+        - "Digital certificate"
+        - "Compare two PDFs"
+    validations:
+      required: false
+  - type: checkboxes
+    id: private
+    attributes:
+      label: "Privacy"
+      options:
+        - label: "I have not attached any private PDF or private details."
+          required: true
